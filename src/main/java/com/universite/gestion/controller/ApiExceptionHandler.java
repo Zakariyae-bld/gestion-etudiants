@@ -29,3 +29,4 @@ public class ApiExceptionHandler {
             .body(Map.of("message", message));
     }
 }
+
